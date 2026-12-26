@@ -669,8 +669,12 @@ function renderListings() {
 
 document.querySelectorAll(".filter-btn").forEach((button) => {
   button.addEventListener("click", () => {
-    document.querySelectorAll(".filter-btn").forEach((item) => item.classList.remove("active"));
+    document.querySelectorAll(".filter-btn").forEach((item) => {
+      item.classList.remove("active");
+      item.setAttribute("aria-pressed", "false");
+    });
     button.classList.add("active");
+    button.setAttribute("aria-pressed", "true");
     currentFilter = button.dataset.filter;
     renderListings();
   });

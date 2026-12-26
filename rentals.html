@@ -26,7 +26,7 @@
   <meta name="twitter:description" content="Featured RV rentals and rentable RV lots at Outdoor Resorts Gatlinburg, 4229 East Parkway, Gatlinburg, Tennessee." />
   <meta name="twitter:image" content="https://outdoorresortsgatlinburg.com/Assets/rentals-social-preview.jpg" />
   <meta name="twitter:image:alt" content="Collage of Outdoor Resorts Gatlinburg rental listings and RV lots." />
-  <link rel="stylesheet" href="styles.css?v=20261128-blog-1" />
+  <link rel="stylesheet" href="styles.css?v=20261226-policies-1" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -172,16 +172,6 @@
   .footer__about{color:rgba(255,255,255,.86);font-weight:800}
   .footer__about:hover{color:#fff}
 </style>
-<!--
-GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comment to turn it on.
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXX');
-</script>
--->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -246,16 +236,16 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
       <p>Some listings are ready-to-stay RV or park model rentals. Others are vacant RV lots where guests bring their own camper. Tent camping is not offered at Outdoor Resorts Gatlinburg.</p>
     </section>
     <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all" type="button">All Listings</button>
-      <button class="filter-btn" data-filter="rv-rental" type="button">RV Rentals</button>
-      <button class="filter-btn" data-filter="rv-lot" type="button">Lot Rentals</button>
-      <button class="filter-btn" data-filter="creekside" type="button">Creekside</button>
-      <button class="filter-btn" data-filter="airbnb" type="button">Airbnb</button>
-      <button class="filter-btn" data-filter="vrbo" type="button">VRBO</button>
-      <button class="filter-btn" data-filter="hipcamp" type="button">Hipcamp</button>
-      <button class="filter-btn" data-filter="owner-direct" type="button">Owner Direct</button>
+      <button class="filter-btn active" data-filter="all" type="button" aria-pressed="true">All Listings</button>
+      <button class="filter-btn" data-filter="rv-rental" type="button" aria-pressed="false">RV Rentals</button>
+      <button class="filter-btn" data-filter="rv-lot" type="button" aria-pressed="false">Lot Rentals</button>
+      <button class="filter-btn" data-filter="creekside" type="button" aria-pressed="false">Creekside</button>
+      <button class="filter-btn" data-filter="airbnb" type="button" aria-pressed="false">Airbnb</button>
+      <button class="filter-btn" data-filter="vrbo" type="button" aria-pressed="false">VRBO</button>
+      <button class="filter-btn" data-filter="hipcamp" type="button" aria-pressed="false">Hipcamp</button>
+      <button class="filter-btn" data-filter="owner-direct" type="button" aria-pressed="false">Owner Direct</button>
     </div>
-    <p class="listing-count" id="listingCount"></p>
+    <p class="listing-count" id="listingCount" aria-live="polite"></p>
     <section class="map-reference" aria-label="Property map">
       <div class="map-note">
         <div>
@@ -357,7 +347,12 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
       </div>
       <div class="footer__bottom">
         <span>&copy; 2026 OutdoorResortsGatlinburg.com</span>
-        <a class="footer__about" href="/about.html">About</a>
+        <span class="footer__legal">
+          <a class="footer__about" href="/about.html">About</a>
+          <a class="footer__about" href="/privacy.html">Privacy</a>
+          <a class="footer__about" href="/terms.html">Terms</a>
+          <a class="footer__about" href="/accessibility.html">Accessibility</a>
+        </span>
         <span>Independent resort information, RV rental, and RV lot rental directory.</span>
       </div>
     </div>

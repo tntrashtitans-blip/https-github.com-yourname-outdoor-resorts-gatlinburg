@@ -46,6 +46,19 @@ a {
   text-decoration: none;
 }
 
+:focus-visible {
+  outline: 3px solid #d8a448;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #133528;
+}
+
+.footer :focus-visible,
+.page-hero--directory :focus-visible,
+.nav__cta:focus-visible {
+  outline-color: #f3d48a;
+  box-shadow: 0 0 0 6px #0b1f17;
+}
+
 .container {
   max-width: 1180px;
   margin: 0 auto;
@@ -893,6 +906,7 @@ a {
   color: rgba(255, 255, 255, .42);
 }
 
+.footer h2,
 .footer h3 {
   margin: 0 0 10px;
   color: var(--white);
@@ -918,11 +932,20 @@ a {
 .footer__bottom {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
   gap: 18px;
   margin-top: 38px;
   padding-top: 22px;
   border-top: 1px solid rgba(255, 255, 255, .12);
   font-size: .8rem;
+}
+
+.footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  align-items: center;
 }
 
 .page-hero {
@@ -2228,6 +2251,8 @@ a {
 .directory-copy a {
   color: var(--forest);
   font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .page-hero--guide {
