@@ -11,7 +11,7 @@
   <meta property="og:description" content="Owner intake for Outdoor Resorts Gatlinburg rental listings, iCal feeds, RV rentals, and rentable RV lots." />
   <meta property="og:image" content="https://outdoorresortsgatlinburg.com/Assets/Rainbow%20over%20pond.jpg" />
   <meta property="og:url" content="https://outdoorresortsgatlinburg.com/list-your-rv.html" />
-  <link rel="stylesheet" href="styles.css?v=20261128-blog-1" />
+  <link rel="stylesheet" href="styles.css?v=20261226-policies-1" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -178,11 +178,24 @@
       box-shadow: 0 0 0 3px rgba(44, 111, 133, 0.15);
     }
 
+    .owner-form input:focus-visible {
+      outline: 3px solid #d8a448;
+      outline-offset: 2px;
+      box-shadow: 0 0 0 6px #133528;
+    }
+
     .owner-form__fine {
       margin: 2px 0 16px;
       color: var(--muted);
       font-size: .84rem;
       line-height: 1.45;
+    }
+
+    .owner-form__fine a {
+      color: var(--forest-dark);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
 
     .owner-form .button {
@@ -213,16 +226,6 @@
   .footer__about{color:rgba(255,255,255,.86);font-weight:800}
   .footer__about:hover{color:#fff}
 </style>
-<!--
-GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comment to turn it on.
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXX');
-</script>
--->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -301,7 +304,7 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
             <input id="owner-ical" name="ical_link" type="url" placeholder="https://...ics" required>
           </div>
 
-          <p class="owner-form__fine">By submitting, you confirm this listing is inside Outdoor Resorts Gatlinburg, you have permission to share this iCal feed, and the information may be used to verify and publish your listing on this directory.</p>
+          <p class="owner-form__fine">By submitting, you confirm this listing is inside Outdoor Resorts Gatlinburg, you have permission to share this iCal feed and listing details, and the information may be used to verify and publish your listing on this directory. See our <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms of Use</a>.</p>
           <button class="button button--primary" type="submit">Submit Listing</button>
         </form>
       </div>
@@ -340,7 +343,12 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
       </div>
       <div class="footer__bottom">
         <span>&copy; 2026 OutdoorResortsGatlinburg.com</span>
-        <a class="footer__about" href="/about.html">About</a>
+        <span class="footer__legal">
+          <a class="footer__about" href="/about.html">About</a>
+          <a class="footer__about" href="/privacy.html">Privacy</a>
+          <a class="footer__about" href="/terms.html">Terms</a>
+          <a class="footer__about" href="/accessibility.html">Accessibility</a>
+        </span>
         <span>Independent resort information, RV rental, and RV lot rental directory.</span>
       </div>
     </div>

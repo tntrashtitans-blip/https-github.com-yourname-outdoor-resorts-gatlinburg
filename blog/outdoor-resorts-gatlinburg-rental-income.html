@@ -15,6 +15,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
+:focus-visible{outline:3px solid #c9993a;outline-offset:2px;box-shadow:0 0 0 6px #2d4a2d}
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
   --forest: #2d4a2d; --forest-mid: #3d6b3d; --forest-light: #e8f0e8;
@@ -45,7 +47,7 @@ nav { background: #fff; border-bottom: 1px solid var(--border); padding: 0 2rem;
 .callout p { margin: 0; color: var(--forest); font-size: 0.97rem; }
 .season-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0; }
 .season-card { border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem 1.4rem; background: var(--cream); }
-.season-card h4 { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--forest); margin-bottom: 0.5rem; }
+.season-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--forest); margin-bottom: 0.5rem; }
 .season-card .rate { font-size: 1.4rem; font-weight: 600; color: var(--forest); margin-bottom: 0.25rem; }
 .season-card p { font-size: 0.85rem; color: var(--text-muted); margin: 0; line-height: 1.55; }
 .fee-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.92rem; }
@@ -131,16 +133,6 @@ footer a { color: rgba(255,255,255,0.48); text-decoration: none; }
   .footer__about{color:rgba(255,255,255,.86);font-weight:800}
   .footer__about:hover{color:#fff}
 </style>
-<!--
-GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comment to turn it on.
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXX');
-</script>
--->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -193,22 +185,22 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
 
   <div class="season-grid">
     <div class="season-card">
-      <h4>Peak season</h4>
+      <h3>Peak season</h3>
       <div class="rate">$130–$250/night</div>
       <p>Memorial Day through Labor Day, fall color weekends (mid-Oct), major holidays. Highest occupancy and rates of the year.</p>
     </div>
     <div class="season-card">
-      <h4>Shoulder season</h4>
+      <h3>Shoulder season</h3>
       <div class="rate">$90–$150/night</div>
       <p>Spring wildflower season (April–May), early fall. Strong demand but softer than peak. Good occupancy with competitive pricing.</p>
     </div>
     <div class="season-card">
-      <h4>Holiday weekends</h4>
+      <h3>Holiday weekends</h3>
       <div class="rate">$150–$250+/night</div>
       <p>July 4th, Thanksgiving, Christmas/New Year's. Some of the highest rates and fastest-booking nights of the year.</p>
     </div>
     <div class="season-card">
-      <h4>Winter / slow season</h4>
+      <h3>Winter / slow season</h3>
       <div class="rate">$70–$110/night</div>
       <p>January through March. Slowest period. Owners who price competitively and maintain strong reviews can still generate bookings.</p>
     </div>
@@ -303,7 +295,7 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
     <a href="https://outdoorresortsgatlinburg.com/">OutdoorResortsGatlinburg.com</a> &nbsp;·&nbsp;
     4229 East Parkway, Gatlinburg, TN 37738 &nbsp;·&nbsp;
     Independent resort information and RV rental directory<br>
-    <a href="/about.html">About</a><br>
+    <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/accessibility.html">Accessibility</a><br>
     This page is for informational purposes only and does not constitute legal, tax, or financial advice.
   </p>
 </footer>

@@ -15,6 +15,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
+:focus-visible{outline:3px solid #c9993a;outline-offset:2px;box-shadow:0 0 0 6px #2d4a2d}
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
   --forest: #2d4a2d; --forest-mid: #3d6b3d; --forest-light: #e8f0e8;
@@ -56,7 +58,7 @@ nav { background: #fff; border-bottom: 1px solid var(--border); padding: 0 2rem;
 .callout p { margin: 0; color: var(--forest); font-size: 0.97rem; }
 .lot-type-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0; }
 .lot-type-card { background: var(--cream); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem 1.4rem; }
-.lot-type-card h4 { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--forest); margin-bottom: 0.4rem; }
+.lot-type-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--forest); margin-bottom: 0.4rem; }
 .lot-type-card .badge { display: inline-block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; background: var(--forest-light); color: var(--forest); padding: 0.2rem 0.6rem; border-radius: 4px; margin-bottom: 0.6rem; }
 .lot-type-card p { font-size: 0.88rem; color: var(--text-muted); margin: 0; line-height: 1.55; }
 .related-guides { margin: 3rem 0 0; padding: 1.5rem; border: 1px solid var(--border); border-radius: 10px; background: var(--cream); }
@@ -136,16 +138,6 @@ footer a { color: rgba(255,255,255,0.48); text-decoration: none; }
   .footer__about{color:rgba(255,255,255,.86);font-weight:800}
   .footer__about:hover{color:#fff}
 </style>
-<!--
-GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comment to turn it on.
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXX');
-</script>
--->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -204,22 +196,22 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
   <div class="lot-type-grid">
     <div class="lot-type-card">
       <div class="badge">Highest demand</div>
-      <h4>Creekside lots</h4>
+      <h3>Creekside lots</h3>
       <p>Lots along the creek running through the resort. The sound of running water is a genuine premium amenity — guests search for it, pay more for it, and mention it in reviews. These lots command the highest nightly rates and fill fastest in peak season.</p>
     </div>
     <div class="lot-type-card">
       <div class="badge">Strong performer</div>
-      <h4>Lake-area lots</h4>
+      <h3>Lake-area lots</h3>
       <p>Lots fronting or near the fishing pond. The pond view and fishing access are appealing to families and couples alike. Lake-adjacent lots consistently outperform interior lots in both rate and occupancy.</p>
     </div>
     <div class="lot-type-card">
       <div class="badge">Good value</div>
-      <h4>Interior lots</h4>
+      <h3>Interior lots</h3>
       <p>Lots away from the creek and lake but still within the resort. Lower acquisition cost relative to waterfront lots. Can still perform well with a quality camper, good photography, and competitive pricing — especially during peak season when all inventory fills.</p>
     </div>
     <div class="lot-type-card">
       <div class="badge">Amenity access</div>
-      <h4>Near amenities</h4>
+      <h3>Near amenities</h3>
       <p>Lots close to the pool, bath house, or resort center. Proximity to amenities is a secondary selling point — guests with kids often specifically note it. Can offset the lack of water frontage in a listing description.</p>
     </div>
   </div>
@@ -293,7 +285,7 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
     <a href="https://outdoorresortsgatlinburg.com/">OutdoorResortsGatlinburg.com</a> &nbsp;·&nbsp;
     4229 East Parkway, Gatlinburg, TN 37738 &nbsp;·&nbsp;
     Independent resort information and RV rental directory<br>
-    <a href="/about.html">About</a><br>
+    <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/accessibility.html">Accessibility</a><br>
     This page is for informational purposes only and does not constitute legal, tax, or financial advice.
   </p>
 </footer>

@@ -15,6 +15,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
+:focus-visible{outline:3px solid #c9993a;outline-offset:2px;box-shadow:0 0 0 6px #2d4a2d}
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
   --forest: #2d4a2d; --forest-mid: #3d6b3d; --forest-light: #e8f0e8;
@@ -44,7 +46,7 @@ nav { background: #fff; border-bottom: 1px solid var(--border); padding: 0 2rem;
 .callout { background: var(--forest-light); border-left: 3px solid var(--forest); border-radius: 0 8px 8px 0; padding: 1.25rem 1.5rem; margin: 2rem 0; }
 .callout p { margin: 0; color: var(--forest); font-size: 0.97rem; }
 .math-block { background: var(--cream); border: 1px solid var(--border); border-radius: 10px; padding: 1.75rem 2rem; margin: 2rem 0; }
-.math-block h4 { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--forest); margin-bottom: 1rem; }
+.math-block h3 { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--forest); margin-bottom: 1rem; }
 .math-row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.5rem 0; border-bottom: 1px solid var(--border); font-size: 0.95rem; color: var(--text-mid); }
 .math-row:last-child { border-bottom: none; }
 .math-row.total { font-weight: 600; color: var(--text-dark); padding-top: 0.75rem; }
@@ -130,16 +132,6 @@ footer a { color: rgba(255,255,255,0.48); text-decoration: none; }
   .footer__about{color:rgba(255,255,255,.86);font-weight:800}
   .footer__about:hover{color:#fff}
 </style>
-<!--
-GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comment to turn it on.
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXX');
-</script>
--->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -200,7 +192,7 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
 
   <div class="two-col">
     <div class="math-block">
-      <h4>Storage scenario</h4>
+      <h3>Storage scenario</h3>
       <div class="math-row"><span class="label">Monthly storage</span><span class="value">$250</span></div>
       <div class="math-row"><span class="label">Annual cost</span><span class="value">$3,000</span></div>
       <div class="math-row"><span class="label">Equity built</span><span class="value">$0</span></div>
@@ -209,7 +201,7 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
       <div class="math-row total"><span class="label">After 10 years</span><span class="value">$30,000 spent</span></div>
     </div>
     <div class="math-block">
-      <h4>HELOC + ORG lot scenario</h4>
+      <h3>HELOC + ORG lot scenario</h3>
       <div class="math-row"><span class="label">Lot purchase price</span><span class="value">$130,000</span></div>
       <div class="math-row"><span class="label">HELOC at 8.5%, 15yr</span><span class="value">~$1,280/mo</span></div>
       <div class="math-row"><span class="label">Est. rental income</span><span class="value">$1,200–$1,800/mo</span></div>
@@ -301,7 +293,7 @@ GA4 placeholder. Tracking is not enabled. Replace G-XXXXXXX and remove this comm
     <a href="https://outdoorresortsgatlinburg.com/">OutdoorResortsGatlinburg.com</a> &nbsp;·&nbsp;
     4229 East Parkway, Gatlinburg, TN 37738 &nbsp;·&nbsp;
     Independent resort information and RV rental directory<br>
-    <a href="/about.html">About</a><br>
+    <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/accessibility.html">Accessibility</a><br>
     This page is for informational purposes only and does not constitute legal, tax, or financial advice.
   </p>
 </footer>
